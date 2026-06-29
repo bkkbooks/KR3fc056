@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc056/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 涼趙𢾺元始術日法八萬九千五十二朔餘四萬七千二百五十一約餘五千三百六萬九右術於率不合宋何承天元嘉術日法七百五十二朔餘三百九十九約餘五千三百五萬八千五百一十右術一十五疆一弱祖沖之大明術日法三千九百三十九
+  hash: sha256:259a9ddd3dbf2eb0570d80dedc361a3975c89c28ed44791b1d83dfe1ce566564
+metadata:
+  title: 日法朔余強弱考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc056.xml
+hash: sha256:ab9ff48612bdbb9e8a661a42f31b9b491b81520ac45208fffe9d7123493d2df2

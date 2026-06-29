@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc056/tls/v1/juan/43
+seq: 43
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 日法朔余強弱考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc056.xml
+hash: sha256:0d717761b8d93dc7067f02cabbdb92af66fb49060063411406776b7bcbc7482d

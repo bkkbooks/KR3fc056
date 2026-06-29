@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc056/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以中上一百六十四退除中次八十七的約餘五千三百四萬八千七百八十少於測定數又棄去左行以中行為左行仍前右行并左右兩行得中上二百一十三中次一百一十三中副四中下一以中上二百一十三退除中次一百一十三得約餘五千三百五萬一千六百四十三少於測定數又棄去左行以中行為左行仍前右行并左右兩行得中上二百六十二中次一百三十九中副五中下一
+  hash: sha256:7c00360836860e97b6a4914955f965b4827b28bd9618c1826326ebcf2924ef37
+metadata:
+  title: 日法朔余強弱考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc056.xml
+hash: sha256:a92fe2b062a184b4d8b1102b1d60d9c6202ead5f9d8d7ca9b0e1db659ea9f513

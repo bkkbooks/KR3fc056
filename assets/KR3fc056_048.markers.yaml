@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR3fc056/bkk/v1/markers/48
+seq: 48
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc056_tls_001-p23.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup18, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: substitution, offset: 6, original: 攷, replacement: 考, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0137}}
+  - {type: xml-element, offset: 16, content: '', id: KR3fc056_tls_048-bkkxmlele1, name: p, role: close}
+  back: []
+hash: sha256:88c723fcb6f5e650f5e25f1d31c1c32307ee6d41b2ebd32960251c9532a24af0

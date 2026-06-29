@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc056/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 劉焯皇極術日法一千二百四十二朔餘六百五十九約餘五千三百五萬九千五百八十一右術二十五疆一弱唐傅仁均戊寅術日法一萬三千六朔餘六千九百一約餘五千三百六萬一百二十六右術二百六十三疆七弱南宮說神龍術日法一百朔餘五十三秒六約餘五千三百六萬右術於不合李淳風麟德術日法一千三百四十朔餘七百一十一約餘五千三百五萬九千七百一右術二十七疆一弱僧一行大衍術日法三千四十朔餘一千六百一十三約餘五千三百五萬九千二百一十右術六十一疆三弱
+  hash: sha256:3650dd93aabf50b50bfdfcbb1f178f4aedbcb2a0605e0e9d2ebe9dd5fad6dc69
+metadata:
+  title: 日法朔余強弱考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc056.xml
+hash: sha256:6d534549c90f0f156900ba21f0aa7c16b363c208369baf88a26cad4ec8bc7293
