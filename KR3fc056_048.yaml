@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 日法朔餘疆弱考同縣門人蔣廷榮校字
-  hash: sha256:d2a6c196375d9d214c4aa1fc7833622c327b7c35e79089ba928024173b699ce5
+  text: 日法朔餘疆弱攷同縣門人蔣廷榮校字
+  hash: sha256:6d00939e67ff197ecc5d4a6442b36e3c20c2c409f54c66cb8832d191c2ad8fc1
 metadata:
   title: 日法朔余強弱考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc056.xml
-hash: sha256:43c317c956e2780e5fcb94d780bae49b27cf99c9e2050c143bb83a64f012bc0e
+hash: sha256:a76b73d5a220b4a7f2e9c4d65dc5e6435e8ddf4d8a19ade979d94c7fce94728c
